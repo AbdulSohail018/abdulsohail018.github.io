@@ -40,9 +40,13 @@
     {
       id: 'walmart',
       title: 'Walmart',
-      tags: ['walmart', 'software engineer', 'spring boot', 'cassandra', 'microservices', 'rest', 'soa', 'j2ee', 'tracy'],
-      summary: 'Software Engineer at Walmart, Oct 2025 to Oct 2026, Tracy, CA.',
+      tags: ['walmart', 'software engineer', 'software engineer iii', 'reactor', 'gcp', 'kafka', 'spark', 'kubernetes', 'grafana', 'prometheus', 'rag', 'langchain', 'spring boot', 'cassandra', 'microservices', 'rest', 'soa', 'j2ee', 'tracy'],
+      summary: 'Software Engineer III at Walmart, Oct 2025 to Oct 2026, Tracy, CA.',
       details: [
+        'Re-architected a legacy eligibility rule engine with Project Reactor and Spring Boot, cutting operational delays by 50%.',
+        'Built event-driven GCP data pipelines with Kafka and Spark, raising throughput by 70%.',
+        'Built Grafana and Prometheus monitoring that cut MTTD by 40% and MTTR by 30%.',
+        'Architected a LangChain RAG agent and self-serve AI workflow that cut support tickets by 47%.',
         'Built production REST APIs with J2EE and Spring Boot in a service-oriented architecture.',
         'Supported distributed microservices handling 10M+ daily transactions.',
         'Worked with Apache Cassandra, CI/CD, JUnit, and Mockito.',
@@ -251,9 +255,9 @@
       verdict: 'Strong fit',
       verdictClass: 'strong',
       score: 95,
-      summary: 'Abdul was a Software Engineer at Walmart (Oct 2025 to Oct 2026) and has production backend, API, and microservices experience.',
+      summary: 'Abdul was a Software Engineer III at Walmart (Oct 2025 to Oct 2026) and has production backend, API, and microservices experience.',
       reasons: [
-        'Software Engineer role at Walmart (Oct 2025 to Oct 2026) with Spring Boot, REST APIs, and microservices.',
+        'Software Engineer III role at Walmart (Oct 2025 to Oct 2026) with Spring Boot, REST APIs, and microservices.',
         'Production engineering work on systems handling 10M+ daily transactions.',
         'Experience with CI/CD, testing, service boundaries, and distributed systems.',
       ],
