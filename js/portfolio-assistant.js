@@ -85,7 +85,7 @@
       id: 'happiest-minds',
       title: 'Happiest Minds',
       tags: ['happiest minds', 'intern', 'churn', 'cassandra', 'tableau', 'random forest', 'gradient boosting', 'rfm', 'telecom', 'bengaluru'],
-      summary: 'Data Scientist Intern at Happiest Minds, May 2019 to Jun 2019, Bengaluru, India.',
+      summary: 'Data Analyst Intern at Happiest Minds, May 2019 to Sep 2019, Bengaluru, India.',
       details: [
         'Analyzed telecom churn with Apache Cassandra and built models in Python, R, and MATLAB.',
         'Applied RFM feature engineering and built Tableau dashboards for retention KPIs.',
@@ -236,7 +236,7 @@
       score: 86,
       summary: 'Abdul has credible modeling, experimentation, and ML project work, with stronger recent depth in engineering and applied AI systems.',
       reasons: [
-        'Data Scientist Intern experience at Happiest Minds with churn modeling and feature engineering.',
+        'Data Analyst Intern experience at Happiest Minds with churn modeling and feature engineering.',
         'ML projects include P2P Lending Risk Prediction and LexLLM with model evaluation and experimentation.',
         'Portfolio shows Python, R, Scikit-learn, XGBoost, and ensemble modeling experience.',
       ],
