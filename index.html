@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Sohail Ahmed — Engineer & Data Architect</title>
+<title>Abdul Sohail Ahmed — Software Engineer III · Backend, Data & AI Systems</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/portfolio-assistant.css?v=3">
 <style>
@@ -675,11 +675,12 @@ nav {
 
 .skills-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 4rem;
   align-items: start;
 }
-.skill-categories { display: flex; flex-direction: column; gap: 2.5rem; }
+.skill-categories { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 4rem; }
+@media (max-width: 760px) { .skill-categories { grid-template-columns: 1fr; } }
 .skill-cat-title {
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -1029,7 +1030,7 @@ footer span { color: var(--cyan); }
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-pre">Software Engineer &amp; Data Architect</div>
+  <div class="hero-pre">Software Engineer III · Backend, Data &amp; AI Systems</div>
   <h1 class="hero-name">
     Abdul Sohail
     <span class="line2">Ahmed</span>
@@ -1042,7 +1043,7 @@ footer span { color: var(--cyan); }
     </div>
   </div>
   <p class="hero-bio">
-    Building scalable systems that process 10M+ daily transactions. Architecting AI pipelines over 52 GB knowledge bases. From Walmart's distributed microservices to LangChain RAG systems — I engineer at the intersection of data and intelligence.
+    Software Engineer III at Walmart. Re-architected an eligibility rule engine for <strong>50% faster decisions</strong>, and shipped a self-serve RAG agent that cut support tickets by <strong>47%</strong>. I build reactive backends, event-driven data pipelines and AI systems that run at 10M+ daily transactions.
   </p>
   <div class="hero-chips">
     <span class="hchip">Spring Boot</span>
@@ -1061,7 +1062,7 @@ footer span { color: var(--cyan); }
   </div>
   <div class="hero-stats">
     <div>
-      <span class="hstat-num" data-count="4">0</span>
+      <span class="hstat-num" data-count="4" data-suffix="+">0</span>
       <div class="hstat-label">Years Experience</div>
       <div class="hstat-bar"></div>
     </div>
@@ -1109,13 +1110,7 @@ footer span { color: var(--cyan); }
             <li>Established a dynamic <em>“no-code” ingestion pipeline</em> that allows teams to upload and index new protocols instantly, ensuring the model adapts to evolving domain constraints without backend deployments.</li>
             <li>Reduced platform support tickets by <em>47%</em> and increased process efficiency by <em>50%</em> by transitioning eligibility resolution from manual engineering triage to an automated, <em>self-serve AI workflow</em>.</li>
             <li>Leveraged AI development tools including <em>GitHub Copilot, Cursor, and internal MCP servers</em> to accelerate development by <em>30%</em>, enhance code quality, and optimize solution design and prototyping processes.</li>
-            <li>Architected and developed <em>production-grade REST APIs</em> using J2EE and Spring Boot under a <em>Service-Oriented Architecture (SOA)</em> model, powered distributed microservices that collectively handled <em>10M+ daily transactions</em> with strict SLA and uptime requirements.</li>
-            <li>Designed <em>event-driven, asynchronous microservices</em> using messaging patterns (publish/subscribe) that decoupled service dependencies, reduced latency bottlenecks, and improved system resilience across Walmart's supply chain and fulfillment infrastructure.</li>
-            <li>Worked with <em>Apache Cassandra</em> for high-throughput distributed data storage — modeling wide-column schemas optimized for read-heavy workloads and configured replication strategies to ensure fault tolerance across data centers.</li>
-            <li>Contributed to a <em>CI/CD pipeline</em> using version-controlled code reviews, automated build checks, and integration test suites, ensuring reliable deployment cadence across staging and production environments.</li>
-            <li>Implemented <em>JUnit and Mockito-based unit test suites</em>, raising overall code coverage by <em>5%</em> and introducing test patterns that the team adopted to standardize coverage expectations across new service modules.</li>
-            <li>Collaborated cross-functionally with product, QA, and platform engineering teams to define <em>API contracts and service boundaries</em>, applying domain-driven design principles to ensure microservices remain loosely coupled and independently deployable.</li>
-            <li>Participated in regular <em>architecture reviews and sprint planning</em>, contributing to decisions around service decomposition, database schema design, and API versioning strategies that affected millions of end-user transactions.</li>
+            <li>Built production-grade <em>REST APIs and event-driven microservices</em> with Spring Boot and <em>Apache Cassandra</em>, handling <em>10M+ daily transactions</em> under strict SLAs, with JUnit/Mockito test suites that raised code coverage by <em>5%</em>.</li>
           </ul>
           <div class="exp-tags">
             <span class="etag">Spring Boot</span><span class="etag">Project Reactor</span><span class="etag">GCP</span><span class="etag">Kafka</span><span class="etag">Spark</span><span class="etag">Kubernetes</span><span class="etag">Grafana</span><span class="etag">LangChain</span><span class="etag">RAG</span><span class="etag">J2EE</span><span class="etag">Cassandra</span><span class="etag">Microservices</span><span class="etag">SOA</span><span class="etag">REST APIs</span><span class="etag">JUnit</span><span class="etag">Mockito</span><span class="etag">CI/CD</span>
@@ -1390,44 +1385,6 @@ footer span { color: var(--cyan); }
           </div>
         </div>
       </div>
-
-      <div>
-        <div class="skill-cat-title" style="margin-bottom:1.5rem;">Proficiency</div>
-        <div class="skill-bars" id="skill-bars-container">
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Python / PySpark</span><span class="skill-bar-pct">95%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:95%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Java / Spring Boot</span><span class="skill-bar-pct">90%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:90%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">SQL / Snowflake</span><span class="skill-bar-pct">92%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:92%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Data Engineering (ETL)</span><span class="skill-bar-pct">93%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:93%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">LangChain / RAG / LLMs</span><span class="skill-bar-pct">88%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:88%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Power BI / Tableau</span><span class="skill-bar-pct">87%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:87%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Azure / Databricks</span><span class="skill-bar-pct">85%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:85%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-head"><span class="skill-bar-name">Docker / Kubernetes</span><span class="skill-bar-pct">80%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="--target-width:80%"></div></div>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -1512,7 +1469,7 @@ footer span { color: var(--cyan); }
 </section>
 
 <footer>
-  <p>© 2025 <span>Abdul Sohail Ahmed</span> — All rights reserved.</p>
+  <p>© 2026 <span>Abdul Sohail Ahmed</span> — All rights reserved.</p>
   <p>Designed &amp; built with <span>HTML · CSS · JS</span> — Zero frameworks</p>
 </footer>
 
@@ -1636,7 +1593,7 @@ document.querySelectorAll('.proj-card').forEach(card => {
    TYPEWRITER
 ═══════════════════════════════ */
 const roles = [
-  'Software Engineer',
+  'Software Engineer III',
   'Data Engineer',
   'AI/ML Builder',
   'Full-Stack Architect',
@@ -1697,7 +1654,7 @@ function animateCounter(el, target, decimals, duration) {
   let start = 0, step = target / (duration / 16);
   const tick = () => {
     start = Math.min(start + step, target);
-    el.textContent = decimals ? start.toFixed(decimals) : Math.floor(start);
+    el.textContent = (decimals ? start.toFixed(decimals) : Math.floor(start)) + (start >= target ? (el.dataset.suffix || '') : '');
     if (start < target) requestAnimationFrame(tick);
   };
   tick();
@@ -1719,6 +1676,6 @@ const heroObserver = new IntersectionObserver(entries => {
 const heroStats = document.querySelector('.hero-stats');
 if (heroStats) heroObserver.observe(heroStats);
 </script>
-<script src="js/portfolio-assistant.js?v=3"></script>
+<script src="js/portfolio-assistant.js?v=4"></script>
 </body>
 </html>

@@ -19,7 +19,7 @@
       id: 'overview',
       title: 'Overview',
       tags: ['about', 'bio', 'summary', 'engineer', 'architect', 'portfolio', 'hire', 'available', 'background', 'profile'],
-      summary: 'Abdul Sohail Ahmed is a Software Engineer and Data Architect in the Bay Area.',
+      summary: 'Abdul Sohail Ahmed is a Software Engineer III focused on backend, data and AI systems, based in the Bay Area.',
       details: [
         'He builds scalable systems that process 10M+ daily transactions.',
         'He architects AI pipelines over large knowledge bases.',
@@ -32,7 +32,7 @@
       tags: ['experience', 'years', 'transactions', 'gpa', 'stats', 'highlights', 'metrics'],
       summary: 'Key portfolio metrics from the hero section.',
       details: [
-        '4 years of professional experience.',
+        '4+ years of experience (about 4 years 3 months across Walmart, Flix, StackGen, Deloitte and Happiest Minds).',
         'Systems handling 10M+ daily transactions.',
         '3.88 GPA at San Jose State University.',
       ],
@@ -176,14 +176,14 @@
       id: 'skills',
       title: 'Skills',
       tags: ['skills', 'stack', 'languages', 'backend', 'data engineering', 'databases', 'ai', 'ml', 'bi', 'proficiency', 'python', 'java', 'sql', 'snowflake', 'spark', 'langchain', 'kubernetes', 'docker'],
-      summary: 'Technical toolkit and proficiency levels from the portfolio.',
+      summary: 'Technical toolkit from the portfolio.',
       details: [
         'Languages: Java, Python, R, and SQL.',
         'Backend and APIs: Spring Boot, J2EE, REST APIs, microservices, and SOA.',
         'Data engineering: Apache Spark, Airflow, DBT, Hadoop, Azure Synapse, and Databricks.',
         'Databases: Snowflake, PostgreSQL, MySQL, MongoDB, and Cassandra.',
         'AI/ML and BI: LangChain, TensorFlow, PyTorch, Scikit-learn, Power BI, Tableau, and Looker.',
-        'Top proficiency areas: Python/PySpark 95%, Java/Spring Boot 90%, SQL/Snowflake 92%, Data Engineering 93%, LangChain/RAG/LLMs 88%, Power BI/Tableau 87%, Azure/Databricks 85%, Docker/Kubernetes 80%.',
+        'Core strengths: Python/PySpark, Java/Spring Boot, SQL/Snowflake, data engineering, LangChain/RAG/LLMs, GCP, Kafka, Docker/Kubernetes.',
       ],
     },
     {
@@ -228,7 +228,7 @@
         'Strong SQL, Snowflake, and data quality work with measurable business outcomes.',
       ],
       evidence: ['flix', 'deloitte', 'vtuber'],
-      skills: ['SQL / Snowflake — 92%', 'Power BI / Tableau — 87%', 'Python / PySpark — 95%', 'Data Engineering (ETL) — 93%'],
+      skills: ['SQL / Snowflake', 'Power BI / Tableau', 'Python / PySpark', 'Data Engineering (ETL)'],
       gaps: ['Current title is Software Engineer, so recent day-to-day work is more backend engineering than reporting.'],
     },
     {
@@ -245,7 +245,7 @@
         'Portfolio shows Python, R, Scikit-learn, XGBoost, and ensemble modeling experience.',
       ],
       evidence: ['happiest-minds', 'p2p', 'lexllm'],
-      skills: ['Python / PySpark — 95%', 'LangChain / RAG / LLMs — 88%', 'Data Engineering (ETL) — 93%', 'Power BI / Tableau — 87%'],
+      skills: ['Python / PySpark', 'LangChain / RAG / LLMs', 'Data Engineering (ETL)', 'Power BI / Tableau'],
       gaps: ['Most recent roles emphasize software engineering and data engineering more than full-time production model ownership.'],
     },
     {
@@ -262,7 +262,7 @@
         'Experience with CI/CD, testing, service boundaries, and distributed systems.',
       ],
       evidence: ['walmart', 'stackgen', 'vtuber'],
-      skills: ['Java / Spring Boot — 90%', 'Python / PySpark — 95%', 'Docker / Kubernetes — 80%', 'SQL / Snowflake — 92%'],
+      skills: ['Java / Spring Boot', 'Python / PySpark', 'Docker / Kubernetes', 'SQL / Snowflake'],
       gaps: ['Frontend depth is present in projects but is not the main focus of his recent work.'],
     },
     {
@@ -279,7 +279,7 @@
         'Flix role included pipeline automation, SQL optimization, and data quality improvements.',
       ],
       evidence: ['stackgen', 'flix', 'walmart'],
-      skills: ['Data Engineering (ETL) — 93%', 'Python / PySpark — 95%', 'SQL / Snowflake — 92%', 'Azure / Databricks — 85%'],
+      skills: ['Data Engineering (ETL)', 'Python / PySpark', 'SQL / Snowflake', 'Azure / Databricks'],
       gaps: ['Some roles also include analytics delivery, so he is broader than a pipeline-only profile.'],
     },
     {
@@ -296,7 +296,7 @@
         'Has shipped API-backed systems in Docker and Kubernetes at StackGen.',
       ],
       evidence: ['walmart', 'stackgen'],
-      skills: ['Java / Spring Boot — 90%', 'Docker / Kubernetes — 80%', 'SQL / Snowflake — 92%', 'Python / PySpark — 95%'],
+      skills: ['Java / Spring Boot', 'Docker / Kubernetes', 'SQL / Snowflake', 'Python / PySpark'],
       gaps: ['Less emphasis on low-level infrastructure or platform engineering than pure backend platform teams.'],
     },
     {
@@ -313,7 +313,7 @@
         'Has project and internship evidence in evaluation, experimentation, and applied AI delivery.',
       ],
       evidence: ['stackgen', 'lexllm', 'p2p'],
-      skills: ['LangChain / RAG / LLMs — 88%', 'Python / PySpark — 95%', 'Data Engineering (ETL) — 93%', 'Docker / Kubernetes — 80%'],
+      skills: ['LangChain / RAG / LLMs', 'Python / PySpark', 'Data Engineering (ETL)', 'Docker / Kubernetes'],
       gaps: ['Portfolio shows more breadth across data and software engineering than a narrow research-heavy ML scientist profile.'],
     },
     {
@@ -330,7 +330,7 @@
         'Can connect product surfaces to analytics and backend services.',
       ],
       evidence: ['vtuber', 'stackgen', 'walmart'],
-      skills: ['Java / Spring Boot — 90%', 'Python / PySpark — 95%', 'Power BI / Tableau — 87%', 'Azure / Databricks — 85%'],
+      skills: ['Java / Spring Boot', 'Python / PySpark', 'Power BI / Tableau', 'Azure / Databricks'],
       gaps: ['The portfolio does not position him primarily as a frontend specialist.'],
     },
     {
@@ -342,12 +342,12 @@
       score: 90,
       summary: 'Abdul already presents as an engineer and data architect, with evidence across distributed systems, data platforms, and AI pipelines.',
       reasons: [
-        'Portfolio headline positions him as a Software Engineer and Data Architect.',
+        'Portfolio headline positions him as a Software Engineer III across backend, data and AI systems.',
         'Experience spans microservices architecture, data platforms, and AI knowledge pipelines.',
         'Has designed service boundaries, ETL systems, and scalable data workflows.',
       ],
       evidence: ['overview', 'walmart', 'stackgen', 'flix'],
-      skills: ['Data Engineering (ETL) — 93%', 'Java / Spring Boot — 90%', 'LangChain / RAG / LLMs — 88%', 'Azure / Databricks — 85%'],
+      skills: ['Data Engineering (ETL)', 'Java / Spring Boot', 'LangChain / RAG / LLMs', 'Azure / Databricks'],
       gaps: ['He is still early in senior architecture tenure compared with dedicated enterprise architect roles.'],
     },
     {
@@ -364,7 +364,7 @@
         'Connects BI outputs to cleaned ETL and warehouse layers.',
       ],
       evidence: ['deloitte', 'flix', 'vtuber'],
-      skills: ['Power BI / Tableau — 87%', 'SQL / Snowflake — 92%', 'Python / PySpark — 95%', 'Data Engineering (ETL) — 93%'],
+      skills: ['Power BI / Tableau', 'SQL / Snowflake', 'Python / PySpark', 'Data Engineering (ETL)'],
       gaps: ['Recent Walmart role is less BI-focused than his analyst and consulting experience.'],
     },
   ];
@@ -518,11 +518,11 @@
     return composeAnswer([
       block('Skill analysis', '<p class="assistant-lead">Abdul\'s strongest portfolio signals cluster around data platforms, backend engineering, and applied AI.</p>'),
       block('Top strengths', list([
-        'Python / PySpark — 95%',
-        'Data Engineering (ETL) — 93%',
-        'SQL / Snowflake — 92%',
-        'Java / Spring Boot — 90%',
-        'LangChain / RAG / LLMs — 88%',
+        'Python / PySpark',
+        'Data Engineering (ETL)',
+        'SQL / Snowflake',
+        'Java / Spring Boot',
+        'LangChain / RAG / LLMs',
       ])),
       block('Where those skills show up', list(skillsEntry.details.slice(0, 4))),
       block('Role implications', list([
@@ -530,7 +530,7 @@
         'Good hiring signals: Data Scientist, ML Engineer, Data Architect, Full-Stack Developer.',
         'He is most differentiated where engineering, data platforms, and AI systems overlap.',
       ])),
-      block('Source', '<p class="assistant-note">Proficiency bars and skill categories come directly from the Skills section of this portfolio.</p>'),
+      block('Source', '<p class="assistant-note">Skill categories come directly from the Skills section of this portfolio.</p>'),
     ]);
   }
 
